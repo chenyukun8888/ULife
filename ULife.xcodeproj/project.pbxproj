@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		DC8DA6142EDDA50A00A245AC /* Ulifelib in Frameworks */ = {isa = PBXBuildFile; productRef = DC8DA6132EDDA50A00A245AC /* Ulifelib */; };
+		DC41828A2EE2F59A0056FBF4 /* UlifeLib in Frameworks */ = {isa = PBXBuildFile; productRef = DC4182892EE2F59A0056FBF4 /* UlifeLib */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -40,7 +40,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				DC8DA6142EDDA50A00A245AC /* Ulifelib in Frameworks */,
+				DC41828A2EE2F59A0056FBF4 /* UlifeLib in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -83,7 +83,7 @@
 			);
 			name = ULife;
 			packageProductDependencies = (
-				DC8DA6132EDDA50A00A245AC /* Ulifelib */,
+				DC4182892EE2F59A0056FBF4 /* UlifeLib */,
 			);
 			productName = ULife;
 			productReference = DC5647252EDD20A700B23650 /* ULife.app */;
@@ -115,7 +115,7 @@
 			mainGroup = DC56471C2EDD20A700B23650;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				DC8DA6122EDDA50A00A245AC /* XCLocalSwiftPackageReference "ULifeLib/Ulifelib" */,
+				DC4182882EE2F59A0056FBF4 /* XCLocalSwiftPackageReference "ULifeLib/UlifeLib" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = DC5647262EDD20A700B23650 /* Products */;
@@ -361,16 +361,16 @@
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
-		DC8DA6122EDDA50A00A245AC /* XCLocalSwiftPackageReference "ULifeLib/Ulifelib" */ = {
+		DC4182882EE2F59A0056FBF4 /* XCLocalSwiftPackageReference "ULifeLib/UlifeLib" */ = {
 			isa = XCLocalSwiftPackageReference;
-			relativePath = ULifeLib/Ulifelib;
+			relativePath = ULifeLib/UlifeLib;
 		};
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		DC8DA6132EDDA50A00A245AC /* Ulifelib */ = {
+		DC4182892EE2F59A0056FBF4 /* UlifeLib */ = {
 			isa = XCSwiftPackageProductDependency;
-			productName = Ulifelib;
+			productName = UlifeLib;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
