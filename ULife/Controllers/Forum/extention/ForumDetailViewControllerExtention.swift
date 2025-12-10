@@ -36,7 +36,7 @@ extension ForumDetailViewController: UITableViewDelegate, UITableViewDataSource
         )
 
         // 实现 cell 的声明出来的方法
-        /// 判断是否为自己的评论
+        // MARK: 判断是否为自己的评论
         if true {
             cell.onCommentTap = { [weak self] in
                 self?.CommentReplyOrDelete(indexPath.row)
@@ -56,7 +56,7 @@ extension ForumDetailViewController: UITableViewDelegate, UITableViewDataSource
             self?.toggleCommentLike(at: indexPath.row)
         }
 
-        
+        // MARK: 判断是否为自己的评论
         if true {
             cell.onReplyTap = { [weak self] reply in
                 self?.ReplyReplyOrDelete(indexPath.row, reply)
